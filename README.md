@@ -42,6 +42,14 @@ Data engineer & cloud builder on **GCP** by day — Linux daily-driver, security
 
 ---
 
+### 📝 Engineering Notes & Blog
+
+Technical write-ups at **[kwaadrat.github.io](https://kwaadrat.github.io/)**:
+- [Shrinking a Rust Cross-Platform Keygen GUI from 3.1 MB to 296 KB](https://kwaadrat.github.io/posts/keyforge-3mb-to-296kb.html)
+- [Notes from Patching Nmap, Hashcat, RustScan, Pwnagotchi & Flipper Zero](https://kwaadrat.github.io/posts/oss-security-tooling-fixes.html)
+
+---
+
 ### 📡 WiGLE
 
 [![WiGLE](https://wigle.net/bi/USYMyCt2JQnVDNXuWg0UQA.png)](https://wigle.net)
