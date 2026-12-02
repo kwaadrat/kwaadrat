@@ -46,7 +46,11 @@ Data engineer & cloud builder on **GCP** by day — Linux daily-driver, security
 
 Technical write-ups at **[kwaadrat.github.io](https://kwaadrat.github.io/)**:
 - [Shrinking a Rust Cross-Platform Keygen GUI from 3.1 MB to 296 KB](https://kwaadrat.github.io/posts/keyforge-3mb-to-296kb.html)
-- [Notes from Patching Nmap, Hashcat, RustScan, Pwnagotchi & Flipper Zero](https://kwaadrat.github.io/posts/oss-security-tooling-fixes.html)
+- [Fixing Nmap's `getCompletionFraction` Off-by-One Probe Budget](https://kwaadrat.github.io/posts/nmap-scan-progress-initial-probe.html)
+- [Adding `hashtype` (Format 7) to Hashcat's `--outfile-format`](https://kwaadrat.github.io/posts/hashcat-outfile-format-hashtype.html)
+- [Supporting Mixed Single Ports and Ranges in RustScan's `PortRanges`](https://kwaadrat.github.io/posts/rustscan-single-ports-portranges.html)
+- [Preventing Backup Wipes on Pwnagotchi `MemoryFS` Write-Back](https://kwaadrat.github.io/posts/pwnagotchi-fs-writeback-hardening.html)
+- [Using a Local Transmitter in Flipper Zero Sub-GHz Key Generators](https://kwaadrat.github.io/posts/flipper-subghz-local-transmitter.html)
 
 ---
 
