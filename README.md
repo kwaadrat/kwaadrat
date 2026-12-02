@@ -45,7 +45,8 @@ Data engineer & cloud builder on **GCP** by day — Linux daily-driver, security
 ### 📝 Engineering Notes & Blog
 
 Technical write-ups at **[kwaadrat.github.io](https://kwaadrat.github.io/)**:
-- [Shrinking a Rust Cross-Platform Keygen GUI from 3.1 MB to 296 KB](https://kwaadrat.github.io/posts/keyforge-3mb-to-296kb.html)
+- [Reclaiming Steam Deck "Other" Storage with a 355 KB Rust Engine & Decky Plugin](https://kwaadrat.github.io/posts/steam-diet-deck-other-storage.html) ([`steam-diet`](https://github.com/kwaadrat/steam-diet))
+- [Shrinking a Rust Cross-Platform Keygen GUI from 3.1 MB to 296 KB](https://kwaadrat.github.io/posts/keyforge-3mb-to-296kb.html) ([`keyforge`](https://github.com/kwaadrat/keyforge))
 - [Fixing Nmap's `getCompletionFraction` Off-by-One Probe Budget](https://kwaadrat.github.io/posts/nmap-scan-progress-initial-probe.html)
 - [Adding `hashtype` (Format 7) to Hashcat's `--outfile-format`](https://kwaadrat.github.io/posts/hashcat-outfile-format-hashtype.html)
 - [Supporting Mixed Single Ports and Ranges in RustScan's `PortRanges`](https://kwaadrat.github.io/posts/rustscan-single-ports-portranges.html)
