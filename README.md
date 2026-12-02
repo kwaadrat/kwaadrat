@@ -1,20 +1,23 @@
 # Hey there, I'm `@kwaadrat` 👋
 
-Linux daily-driver, security tinkerer, and low-level bug hunter. I like breaking things to understand how they work — and then sending clean fixes upstream. 🔧🐧
+Data engineer & cloud builder on **GCP** by day — Linux daily-driver, security tinkerer, and low-level bug hunter by night. I like breaking things to understand how they work, automating infrastructure, and sending clean fixes upstream. 🔧🐧☁️
 
 ---
 
 ### 🔍 What I'm into & hacking on
 
+- ☁️ **Data & Cloud Engineering:** Building data pipelines and IaC on **Google Cloud (GCP)** with **Terraform**, **Python**, and **SQL**
 - 🛡️ **Security & Recon:** Contributing fixes and improvements to [`nmap`](https://github.com/nmap/nmap), [`RustScan`](https://github.com/bee-san/RustScan), and [`hashcat`](https://github.com/hashcat/hashcat)
 - 📡 **RF, Wi-Fi & Hardware:** Tinkering with [`Flipper Zero (Unleashed)`](https://github.com/DarkFlippers/unleashed-firmware) (Sub-GHz), [`Pwnagotchi`](https://github.com/jayofelony/pwnagotchi), and wardriving on WiGLE
 - 🎮 **Systems & Graphics Internals:** Debugging concurrency, memory write-watch, and Proton/D3D12 compatibility in [`foxhound`](https://github.com/readmet3xt-lab/foxhound)
-- 📊 **Data & Backend:** Building tools and scripts with **Python**, **C#**, and **SQL**
+- 📊 **Data & Backend:** Automation, APIs, and data tooling with **Python**, **C#**, and **SQL**
 
 ---
 
 ### 🧰 Toolbox
 
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
