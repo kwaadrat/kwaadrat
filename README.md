@@ -26,8 +26,7 @@ Linux daily-driver, security tinkerer, and low-level bug hunter. I like breaking
 
 ### 📡 WiGLE
 
-<!-- Paste your WiGLE badge URL from https://wigle.net/account (e.g. ![WiGLE](https://wigle.net/bi/YOUR_BADGE_ID.png)) -->
-*Wardriving stats badge coming soon — WiGLE account link goes here!* 🗺️📶
+[![WiGLE](https://wigle.net/bi/USYMyCt2JQnVDNXuWg0UQA.png)](https://wigle.net)
 
 ---
 
